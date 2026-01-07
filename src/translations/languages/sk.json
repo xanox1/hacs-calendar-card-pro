@@ -91,6 +91,7 @@
     "title_color": "Farba názvu",
     "card_styling": "Štýl karty",
     "background_color": "Farba pozadia",
+    "background_color_opacity": "Nepriehľadnosť farby pozadia",
     "height_mode": "Režim výšky",
     "auto": "Automatická výška",
     "fixed": "Pevná výška",

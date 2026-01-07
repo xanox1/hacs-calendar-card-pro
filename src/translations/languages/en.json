@@ -92,6 +92,7 @@
     "title_color": "Title color",
     "card_styling": "Card Styling",
     "background_color": "Background color",
+    "background_color_opacity": "Background color opacity",
     "height_mode": "Height mode",
     "auto": "Auto height",
     "fixed": "Fixed height",

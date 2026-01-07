@@ -31,6 +31,7 @@ export interface Config {
 
   // Layout and spacing
   background_color: string;
+  background_color_opacity: number;
   accent_color: string;
   vertical_line_width: string;
   day_spacing: string;

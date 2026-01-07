@@ -12,8 +12,15 @@ import type * as Types from '../config/types';
  * Returns an object with property-value pairs for use with styleMap
  */
 export function generateCustomPropertiesObject(config: Types.Config): Record<string, string> {
+  // Calculate background color with opacity
+  const backgroundColorOpacity = config.background_color_opacity ?? 100;
+  const backgroundColorWithOpacity =
+    backgroundColorOpacity < 100
+      ? `color-mix(in srgb, ${config.background_color} ${backgroundColorOpacity}%, transparent)`
+      : config.background_color;
+
   const props: Record<string, string> = {
-    '--calendar-card-background-color': config.background_color,
+    '--calendar-card-background-color': backgroundColorWithOpacity,
     '--calendar-card-font-size-weekday': config.weekday_font_size,
     '--calendar-card-font-size-day': config.day_font_size,
     '--calendar-card-font-size-month': config.month_font_size,
