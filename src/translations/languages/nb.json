@@ -92,6 +92,7 @@
     "title_color": "Tittelfarge",
     "card_styling": "Kortformatering",
     "background_color": "Bakgrunnsfarge",
+    "background_color_opacity": "Bakgrunnsfarge opasitet",
     "height_mode": "Høydemodus",
     "auto": "Automatisk høyde",
     "fixed": "Fast høyde",

@@ -692,6 +692,11 @@ export class CalendarCardProEditor extends LitElement {
             <!-- Card Styling -->
             <h3>${this._getTranslation('card_styling')}</h3>
             ${this.addTextField('background_color', this._getTranslation('background_color'))}
+            ${this.addTextField(
+              'background_color_opacity',
+              this._getTranslation('background_color_opacity'),
+              'number',
+            )}
             ${this.addSelectField(
               'height_mode',
               this._getTranslation('height_mode'),

@@ -34,6 +34,7 @@ export const DEFAULT_CONFIG: Types.Config = {
 
   // Layout and spacing
   background_color: 'var(--ha-card-background)',
+  background_color_opacity: 100,
   accent_color: '#03a9f4',
   vertical_line_width: '2px',
   day_spacing: '10px',
